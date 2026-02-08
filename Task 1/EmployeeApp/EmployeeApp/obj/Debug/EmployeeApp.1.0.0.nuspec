@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>EmployeeApp</id>
+    <version>1.0.0</version>
+    <authors>EmployeeApp</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\chirayu.parmar\source\repos\EmployeeApp\EmployeeApp\bin\Debug\net8.0\EmployeeApp.runtimeconfig.json" target="lib\net8.0\EmployeeApp.runtimeconfig.json" />
+    <file src="C:\Users\chirayu.parmar\source\repos\EmployeeApp\EmployeeApp\bin\Debug\net8.0\EmployeeApp.dll" target="lib\net8.0\EmployeeApp.dll" />
+  </files>
+</package>

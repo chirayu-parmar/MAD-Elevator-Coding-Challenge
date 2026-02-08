@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|c:\\users\\chirayu.parmar\\source\\repos\\employeeapp\\employeeapp\\service\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\service\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|c:\\users\\chirayu.parmar\\source\\repos\\employeeapp\\employeeapp\\employeedata.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\employeedata.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|c:\\users\\chirayu.parmar\\source\\repos\\employeeapp\\employeeapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|c:\\users\\chirayu.parmar\\source\\repos\\employeeapp\\employeeapp\\repository\\csvemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\repository\\csvemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|c:\\users\\chirayu.parmar\\source\\repos\\employeeapp\\employeeapp\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|c:\\users\\chirayu.parmar\\source\\repos\\employeeapp\\employeeapp\\service\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\service\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|c:\\users\\chirayu.parmar\\source\\repos\\employeeapp\\employeeapp\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03123513-2732-44EE-9655-79AFA1722DDF}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeData.csv",
+              "DocumentMoniker": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\EmployeeData.csv",
+              "RelativeDocumentMoniker": "EmployeeApp\\EmployeeData.csv",
+              "ToolTip": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\EmployeeData.csv",
+              "RelativeToolTip": "EmployeeApp\\EmployeeData.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-02-08T19:11:45.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\Service\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\Service\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\Service\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeApp\\Service\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:11:54.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\model\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\model\\Employee.cs",
+              "ToolTip": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\model\\Employee.cs",
+              "RelativeToolTip": "EmployeeApp\\model\\Employee.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAuwEYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:37:46.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\repository\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\repository\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\repository\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeApp\\repository\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:24:51.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CsvEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\repository\\CsvEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\repository\\CsvEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\repository\\CsvEmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeApp\\repository\\CsvEmployeeRepository.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAIwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T04:17:31.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\Service\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\Service\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\Service\\DepartmentService.cs",
+              "RelativeToolTip": "EmployeeApp\\Service\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:23:14.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\Program.cs",
+              "ToolTip": "C:\\Users\\chirayu.parmar\\source\\repos\\EmployeeApp\\EmployeeApp\\Program.cs",
+              "RelativeToolTip": "EmployeeApp\\Program.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAiwJYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T01:33:41.631Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

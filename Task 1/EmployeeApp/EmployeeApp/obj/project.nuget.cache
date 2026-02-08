@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "rxZZCT4Q8FM=",
+  "success": true,
+  "projectFilePath": "/Users/chirayu/Desktop/GitHub/MAD-Elevator-Coding-Challenge/Task 1/EmployeeApp/EmployeeApp/EmployeeApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/chirayu/.nuget/packages/microsoft.netcore.app.ref/8.0.20/microsoft.netcore.app.ref.8.0.20.nupkg.sha512",
+    "/Users/chirayu/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.20/microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512",
+    "/Users/chirayu/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.20/microsoft.netcore.app.host.osx-arm64.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}

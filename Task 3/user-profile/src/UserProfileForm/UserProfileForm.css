@@ -1,0 +1,151 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 16px 12px;
+  box-sizing: border-box;
+}
+
+.user-profile {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  padding: 16px; 
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.header {
+  margin-bottom: 16px; 
+  text-align: center;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #213547;
+}
+
+.birthday-banner {
+  margin-top: 8px;
+  padding: 6px 12px; 
+  display: inline-block;
+  background-color: #fff3cd;
+  color: #850d04;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.section {
+  margin-top: 12px;    
+}
+
+.section-title {
+  margin: 0 0 6px 0;
+  font-size: 0.95rem;         
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.section-row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.field.full {
+  flex: 0 0 100%;
+}
+
+.field label {
+  color: #555;
+  font-weight: 500;
+  margin-bottom: 4px;  
+  font-size: 0.95rem;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;        
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  height: 38px;          
+}
+
+.field textarea {
+  height: auto;
+  min-height: 70px;         
+  resize: vertical;
+}
+
+.field input:disabled,
+.field textarea:disabled,
+.field select:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.field .react-tel-input {
+  width: 100%;
+}
+
+.react-tel-input {
+  color: #1f2937; 
+}
+
+.field .react-tel-input .form-control {
+  width: 100%;
+  height: 38px;    
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.required-error {
+  color: red;
+  margin-left: 4px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-top: 3px;    
+}
+
+.button-bar {
+  margin-top: 12px;       
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.button-bar button {
+  border: none;
+  border-radius: 10px;
+  padding: 9px 14px;          
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button-bar button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button-bar button:hover {
+  filter: brightness(0.95);
+}
